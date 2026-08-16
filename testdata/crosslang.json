@@ -1,0 +1,505 @@
+{
+  "sketches": [
+    {
+      "name": "empty",
+      "alpha": 0.01,
+      "values": [],
+      "base64": "1QF7FK5H4XqEPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+      "count": 0,
+      "sum": 0,
+      "quantiles": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      }
+    },
+    {
+      "name": "single",
+      "alpha": 0.01,
+      "values": [
+        42
+      ],
+      "base64": "1QF7FK5H4XqEPwAAAAAAAAAAAAAAAAAARUAAAAAAAABFQAAAAAAAAEVAAfYCAQ==",
+      "count": 1,
+      "sum": 42,
+      "quantiles": {
+        "p50": 42,
+        "p95": 42,
+        "p99": 42
+      }
+    },
+    {
+      "name": "zeros",
+      "alpha": 0.01,
+      "values": [
+        0,
+        0,
+        0,
+        1e-12
+      ],
+      "base64": "1QF7FK5H4XqEPwAAAAAAABBAEeotgZmXcT0AAAAAAAAAABHqLYGZl3E9AA==",
+      "count": 4,
+      "sum": 1e-12,
+      "quantiles": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      }
+    },
+    {
+      "name": "latency-ms",
+      "alpha": 0.01,
+      "values": [
+        1.5,
+        2,
+        2.25,
+        3,
+        8,
+        13.75,
+        27,
+        210,
+        1900
+      ],
+      "base64": "1QF7FK5H4XqEPwAAAAAAAAAAAAAAAADvoEAAAAAAAAD4PwAAAAAAsJ1AASoBHAEMARwBYgE4AUIBzgEB3AEB",
+      "count": 9,
+      "sum": 2167.5,
+      "quantiles": {
+        "p50": 7.924973703917073,
+        "p95": 210.63532939327288,
+        "p99": 210.63532939327288
+      }
+    },
+    {
+      "name": "row-counts",
+      "alpha": 0.01,
+      "values": [
+        0,
+        1,
+        30,
+        30,
+        30,
+        31,
+        30000
+      ],
+      "base64": "1QF7FK5H4XqEPwAAAAAAAPA/AAAAAIBq3UAAAAAAAAAAAAAAAAAATN1AAQAB1gIDAgGwBQE=",
+      "count": 7,
+      "sum": 30122,
+      "quantiles": {
+        "p50": 30.26717133872189,
+        "p95": 30.878629345564757,
+        "p99": 30.878629345564757
+      }
+    },
+    {
+      "name": "wide-range",
+      "alpha": 0.01,
+      "values": [
+        0.14285714285714285,
+        0.5714285714285714,
+        1.2857142857142858,
+        2.2857142857142856,
+        3.5714285714285716,
+        5.142857142857143,
+        7,
+        9.142857142857142,
+        11.571428571428571,
+        14.285714285714286,
+        17.285714285714285,
+        20.571428571428573,
+        24.142857142857142,
+        28,
+        32.142857142857146,
+        36.57142857142857,
+        41.285714285714285,
+        46.285714285714285,
+        51.57142857142857,
+        57.142857142857146,
+        63,
+        69.14285714285714,
+        75.57142857142857,
+        82.28571428571429,
+        89.28571428571429,
+        96.57142857142857,
+        104.14285714285714,
+        112,
+        120.14285714285714,
+        128.57142857142858,
+        137.28571428571428,
+        146.28571428571428,
+        155.57142857142858,
+        165.14285714285714,
+        175,
+        185.14285714285714,
+        195.57142857142858,
+        206.28571428571428,
+        217.28571428571428,
+        228.57142857142858,
+        240.14285714285714,
+        252,
+        264.14285714285717,
+        276.57142857142856,
+        289.2857142857143,
+        302.2857142857143,
+        315.57142857142856,
+        329.14285714285717,
+        343,
+        357.14285714285717,
+        371.57142857142856,
+        386.2857142857143,
+        401.2857142857143,
+        416.57142857142856,
+        432.14285714285717,
+        448,
+        464.14285714285717,
+        480.57142857142856,
+        497.2857142857143,
+        514.2857142857143,
+        531.5714285714286,
+        549.1428571428571,
+        567,
+        585.1428571428571,
+        603.5714285714286,
+        622.2857142857143,
+        641.2857142857143,
+        660.5714285714286,
+        680.1428571428571,
+        700,
+        720.1428571428571,
+        740.5714285714286,
+        761.2857142857143,
+        782.2857142857143,
+        803.5714285714286,
+        825.1428571428571,
+        847,
+        869.1428571428571,
+        891.5714285714286,
+        914.2857142857143,
+        937.2857142857143,
+        960.5714285714286,
+        984.1428571428571,
+        1008,
+        1032.142857142857,
+        1056.5714285714287,
+        1081.2857142857142,
+        1106.2857142857142,
+        1131.5714285714287,
+        1157.142857142857,
+        1183,
+        1209.142857142857,
+        1235.5714285714287,
+        1262.2857142857142,
+        1289.2857142857142,
+        1316.5714285714287,
+        1344.142857142857,
+        1372,
+        1400.142857142857,
+        1428.5714285714287,
+        1457.2857142857142,
+        1486.2857142857142,
+        1515.5714285714287,
+        1545.142857142857,
+        1575,
+        1605.142857142857,
+        1635.5714285714287,
+        1666.2857142857142,
+        1697.2857142857142,
+        1728.5714285714287,
+        1760.142857142857,
+        1792,
+        1824.142857142857,
+        1856.5714285714287,
+        1889.2857142857142,
+        1922.2857142857142,
+        1955.5714285714287,
+        1989.142857142857,
+        2023,
+        2057.1428571428573,
+        2091.5714285714284,
+        2126.285714285714,
+        2161.285714285714,
+        2196.5714285714284,
+        2232.1428571428573,
+        2268,
+        2304.1428571428573,
+        2340.5714285714284,
+        2377.285714285714,
+        2414.285714285714,
+        2451.5714285714284,
+        2489.1428571428573,
+        2527,
+        2565.1428571428573,
+        2603.5714285714284,
+        2642.285714285714,
+        2681.285714285714,
+        2720.5714285714284,
+        2760.1428571428573,
+        2800,
+        2840.1428571428573,
+        2880.5714285714284,
+        2921.285714285714,
+        2962.285714285714,
+        3003.5714285714284,
+        3045.1428571428573,
+        3087,
+        3129.1428571428573,
+        3171.5714285714284,
+        3214.285714285714,
+        3257.285714285714,
+        3300.5714285714284,
+        3344.1428571428573,
+        3388,
+        3432.1428571428573,
+        3476.5714285714284,
+        3521.285714285714,
+        3566.285714285714,
+        3611.5714285714284,
+        3657.1428571428573,
+        3703,
+        3749.1428571428573,
+        3795.5714285714284,
+        3842.285714285714,
+        3889.285714285714,
+        3936.5714285714284,
+        3984.1428571428573,
+        4032,
+        4080.1428571428573,
+        4128.571428571428,
+        4177.285714285715,
+        4226.285714285715,
+        4275.571428571428,
+        4325.142857142857,
+        4375,
+        4425.142857142857,
+        4475.571428571428,
+        4526.285714285715,
+        4577.285714285715,
+        4628.571428571428,
+        4680.142857142857,
+        4732,
+        4784.142857142857,
+        4836.571428571428,
+        4889.285714285715,
+        4942.285714285715,
+        4995.571428571428,
+        5049.142857142857,
+        5103,
+        5157.142857142857,
+        5211.571428571428,
+        5266.285714285715,
+        5321.285714285715,
+        5376.571428571428,
+        5432.142857142857,
+        5488,
+        5544.142857142857,
+        5600.571428571428,
+        5657.285714285715,
+        5714.285714285715
+      ],
+      "base64": "1QF7FK5H4XqEPwAAAAAAAAAAJkmSJBltF0GSJEmSJEnCPyVJkiRJUrZAAcEBAYwBAVABOgEsASQBIAEaARgBFAEUARIBEAEOAQ4BDAEOAQoBDAEKAQoBCAEKAQgBCAEIAQgBBgEIAQYBCAEGAQYBBgEGAQYBBAEGAQYBBAEGAQQBBAEGAQQBBAEEAQQBBAEEAQQBBAEEAQQBBAEEAQIBBAEEAQQBAgEEAQQBAgEEAQIBBAECAQQBAgECAQQBAgEEAQIBAgEEAQIBAgECAQQBAgECAQIBAgEEAQIBAgECAQIBAgECAQIBBAECAQIBAgECAQIBAgECAQIBAgECAQIBAgICAQIBAgECAQIBAgECAQIBAgICAQIBAgECAQICAgECAQIBAgICAQIBAgICAQIBAgICAQIBAgICAQICAgECAQICAgECAgIBAgICAQICAgICAQICAgECAgICAgECAgICAgECAgICAgICAgIBAgICAgICAgICAgICAgICAQICAgI=",
+      "count": 200,
+      "sum": 383814.2857142858,
+      "quantiles": {
+        "p50": 1436.826793446557,
+        "p95": 5167.968832602158,
+        "p99": 5598.408732471023
+      }
+    },
+    {
+      "name": "alpha-05",
+      "alpha": 0.05,
+      "values": [
+        1,
+        10,
+        100,
+        1000
+      ],
+      "base64": "1QGamZmZmZmpPwAAAAAAAAAAAAAAAABckUAAAAAAAADwPwAAAAAAQI9AAQABMAEuAS4B",
+      "count": 4,
+      "sum": 1111,
+      "quantiles": {
+        "p50": 10.493014090054544,
+        "p95": 104.86032828007926,
+        "p99": 104.86032828007926
+      }
+    }
+  ],
+  "sql": [
+    {
+      "input": "select o.id, o.user_id from demo.orders o where o.user_id = $1 order by o.created_at desc limit 30",
+      "normalized": "select o.id,o.user_id from demo.orders o where o.user_id = ? order by o.created_at desc limit ?",
+      "name": "select:orders"
+    },
+    {
+      "input": "SELECT  *\n     FROM demo.orders\n    WHERE user_id = 42\n      AND status = 'paid'   -- only the ones that went through\n      AND created_at > '2024-01-01'",
+      "normalized": "SELECT * FROM demo.orders WHERE user_id = ? AND status = ? AND created_at > ?",
+      "name": "select:orders"
+    },
+    {
+      "input": "select * from users where id in (1, 2, 3, 4, 5)",
+      "normalized": "select * from users where id in(?)",
+      "name": "select:users"
+    },
+    {
+      "input": "select * from users where id in ($1, $2, $3)",
+      "normalized": "select * from users where id in(?)",
+      "name": "select:users"
+    },
+    {
+      "input": "insert into demo.order_items (order_id, product_id) values (1, 2), (3, 4), (5, 6)",
+      "normalized": "insert into demo.order_items(order_id,product_id)values(?,?)",
+      "name": "insert:order_items"
+    },
+    {
+      "input": "insert into \"Orders\" (\"userId\", total) values ($1, $2) returning id",
+      "normalized": "insert into \"Orders\"(\"userId\",total)values(?,?)returning id",
+      "name": "insert:Orders"
+    },
+    {
+      "input": "update demo.orders set status = 'shipped' where id = 99",
+      "normalized": "update demo.orders set status = ? where id = ?",
+      "name": "update:orders"
+    },
+    {
+      "input": "delete from demo.sessions where expires_at < now()",
+      "normalized": "delete from demo.sessions where expires_at < now()",
+      "name": "delete:sessions"
+    },
+    {
+      "input": "with recent as (select id from demo.orders where created_at > now() - interval '1 day')\n   select i.* from demo.order_items i join recent r on r.id = i.order_id",
+      "normalized": "with recent as(select id from demo.orders where created_at > now()- interval ?)select i.* from demo.order_items i join recent r on r.id = i.order_id",
+      "name": "select:order_items"
+    },
+    {
+      "input": "with d as (select * from unnest(array[1,2,3]) as t(x)) select x from d",
+      "normalized": "with d as(select * from unnest(array[?,?,?])as t(x))select x from d",
+      "name": "select:unnest"
+    },
+    {
+      "input": "select count(*) from demo.orders where total_cents > 1000.50 and discount = -3e2",
+      "normalized": "select count(*)from demo.orders where total_cents > ? and discount = -?",
+      "name": "select:orders"
+    },
+    {
+      "input": "select $tag$ a literal with 'quotes' $tag$, 'it''s escaped' from demo.products",
+      "normalized": "select ?,? from demo.products",
+      "name": "select:products"
+    },
+    {
+      "input": "select /* a hint */ p.name from demo.products p where p.category = 'tools'",
+      "normalized": "select p.name from demo.products p where p.category = ?",
+      "name": "select:products"
+    },
+    {
+      "input": "select 1",
+      "normalized": "select ?",
+      "name": "select"
+    },
+    {
+      "input": "BEGIN",
+      "normalized": "BEGIN",
+      "name": "begin"
+    },
+    {
+      "input": "select * from demo.orders o where o.id = any($1)",
+      "normalized": "select * from demo.orders o where o.id = any(?)",
+      "name": "select:orders"
+    },
+    {
+      "input": "select col2, x1 from t where col2 = 12",
+      "normalized": "select col2,x1 from t where col2 = ?",
+      "name": "select:t"
+    }
+  ],
+  "routes": [
+    {
+      "input": "/users/42/orders",
+      "templated": "/users/:id/orders"
+    },
+    {
+      "input": "/users/42",
+      "templated": "/users/:id"
+    },
+    {
+      "input": "/users/alice@example.com/orders",
+      "templated": "/users/:id/orders"
+    },
+    {
+      "input": "/products?category=tools",
+      "templated": "/products"
+    },
+    {
+      "input": "/orders/9f8b1c2d-3e4f-4a5b-8c7d-0e1f2a3b4c5d",
+      "templated": "/orders/:uuid"
+    },
+    {
+      "input": "/assets/0123456789abcdef0123456789abcdef",
+      "templated": "/assets/:hash"
+    },
+    {
+      "input": "/stops/es:renfe-cer:stop:71801",
+      "templated": "/stops/:id"
+    },
+    {
+      "input": "/",
+      "templated": "/"
+    },
+    {
+      "input": "/health",
+      "templated": "/health"
+    },
+    {
+      "input": "/a/b/c",
+      "templated": "/a/b/c"
+    }
+  ],
+  "messages": [
+    {
+      "input": "duplicate key value violates unique constraint \"users_email_key\" DETAIL: Key (email)=(alice@example.com) already exists.",
+      "redacted": "duplicate key value violates unique constraint 'users_email_key' DETAIL: Key (email)=(<email>) already exists."
+    },
+    {
+      "input": "Cannot read properties of undefined (reading 'name')",
+      "redacted": "Cannot read properties of undefined (reading 'name')"
+    },
+    {
+      "input": "Invalid email 'alice@example.com' for account 918273645",
+      "redacted": "Invalid email '<value>' for account <n>"
+    },
+    {
+      "input": "request to https://api.stripe.com/v1/charges failed with 402",
+      "redacted": "request to <url> failed with <n>"
+    },
+    {
+      "input": "token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0 rejected",
+      "redacted": "token <jwt>.<jwt> rejected"
+    },
+    {
+      "input": "no rows in result set for id 9f8b1c2d-3e4f-4a5b-8c7d-0e1f2a3b4c5d",
+      "redacted": "no rows in result set for id <uuid>"
+    },
+    {
+      "input": "pq: value \"4111111111111111\" out of range for type integer",
+      "redacted": "pq: value '<value>' out of range for type integer"
+    },
+    {
+      "input": "dial tcp 10.0.0.7:5432: connect: connection refused",
+      "redacted": "dial tcp <n>.0.0.7:<n>: connect: connection refused"
+    },
+    {
+      "input": "context deadline exceeded",
+      "redacted": "context deadline exceeded"
+    },
+    {
+      "input": "unexpected \"a 'quoted' thing\" in mixed quotes",
+      "redacted": "unexpected '<value>' in mixed quotes"
+    },
+    {
+      "input": "checksum 3f5a9c1d2e8b4a6f7c0d1e2f mismatch",
+      "redacted": "checksum <hex> mismatch"
+    },
+    {
+      "input": "",
+      "redacted": null
+    }
+  ]
+}

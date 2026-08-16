@@ -1,0 +1,5 @@
+# Profiling dumps and compiled test binaries. `go test -cpuprofile` drops these
+# into the package directory, and 10MB of Mach-O is not source.
+*.out
+*.test
+.DS_Store
